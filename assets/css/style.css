@@ -1,0 +1,235 @@
+/* General Styling */
+:root {
+    --main-color: #390718;
+    --dark-color: #390718;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Hero Section */
+section.bg-light:first-of-type {
+    background: linear-gradient(135deg, #eaf4ff, #ffffff);
+}
+
+.display-4 {
+    font-weight: 700;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+/* Images */
+img {
+    max-width: 100%;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+}
+
+.card h3 {
+    color: #1c3508;
+    font-weight: bold;
+}
+
+/* Smooth page animation */
+body {
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card hover animation */
+.card {
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Button animation */
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* HERO ANIMATIONS */
+.animate-title {
+    animation: slideDown 1s ease-in-out;
+}
+
+.animate-text {
+    animation: fadeIn 2s ease-in;
+}
+
+.animate-btn {
+    animation: fadeIn 2.5s ease-in;
+}
+
+/* Keyframes */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Smooth hover popup animation for cards */
+.card {
+    transition: all 0.3s ease-in-out;
+    border-radius: 12px;
+}
+
+/* When mouse goes on card */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Smooth button hover */
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.animate-title {
+    animation: slideDown 1s ease-in-out;
+}
+
+.animate-text {
+    animation: fadeIn 2s ease-in;
+}
+
+.animate-btn {
+    animation: fadeIn 2.5s ease-in;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.btn-primary {
+    background-color: #28a745 !important;
+    border-color: #28a745 !important;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #1e7e34 !important;
+    border-color: #1e7e34 !important;
+    transform: scale(1.05);
+}
+
+/* FORCE ALL HEADINGS GREEN */
+h1, h2, h3, h4, h5, h6 {
+    color: #082e11 !important;
+}
+
+/* ADMIN PAGE BACKGROUND */
+.admin-body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+   background-image: url("images/old-age-bg.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(8, 60, 32, 0.402);
+    padding: 12px 20px;
+    color: white;
+}
+
+/* LOGO */
+.admin-navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    background-color: #28a745;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* MAIN CONTENT BOX */
+.admin-container {
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
